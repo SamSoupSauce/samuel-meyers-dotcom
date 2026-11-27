@@ -2,9 +2,9 @@
 title: 'Tickets: Simple Task Management'
 pubDate: 2026-11-27
 description: 'Zero-bloat, repo-native markdown task tracking for autonomous agents and CLI workflows.'
-author: 'Jack Clay'
+author: 'Samuel Meyers'
 image:
-  url: '/tickets-banner.jpg'
+  url: '/tickets-banner.png'
   alt: 'Tickets Skill Announcement Banner'
 tags: ["ai", "agents", "cli", "project", "open-source"]
 ---
