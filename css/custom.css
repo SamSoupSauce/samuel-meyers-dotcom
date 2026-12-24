@@ -1,0 +1,151 @@
+/* Minimal custom styles complementing Pico.css */
+
+:root {
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Header & Brand */
+.site-header {
+  border-bottom: 1px solid var(--pico-muted-border-color);
+  padding: 0.75rem 0;
+  margin-bottom: 2rem;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--pico-color);
+}
+
+.brand-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+nav a.active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+#theme-toggle {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Hero */
+.hero {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--pico-muted-border-color);
+  margin-bottom: 2.5rem;
+}
+
+.hero-subtitle {
+  font-family: var(--font-mono);
+  color: var(--pico-primary);
+  font-size: 0.95rem;
+}
+
+/* Demo & Project Cards */
+.demo-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--pico-border-radius);
+  margin-bottom: 0.75rem;
+}
+
+.demo-card {
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+
+.demo-card:hover {
+  transform: translateY(-3px);
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.tag-badge {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  background: var(--pico-secondary-background);
+  color: var(--pico-secondary-inverse);
+}
+
+/* Telemetry Box */
+.telemetry-box {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.telemetry-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.35rem 0;
+  border-bottom: 1px dashed var(--pico-muted-border-color);
+}
+
+.telemetry-row:last-child {
+  border-bottom: none;
+}
+
+.telemetry-label {
+  color: var(--pico-muted-color);
+}
+
+/* Filter bar */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-btn {
+  padding: 0.3rem 0.75rem;
+  font-size: 0.82rem;
+  margin: 0;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 1px solid var(--pico-muted-border-color);
+  padding: 1.5rem 0;
+  margin-top: 3rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--pico-muted-color);
+}
+
+.footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
